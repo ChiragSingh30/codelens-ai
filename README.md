@@ -10,6 +10,8 @@ Paste any public GitHub repository URL to map its architecture on an interactive
 ![Supabase](https://img.shields.io/badge/Supabase-pgvector-3ECF8E?logo=supabase&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?logo=google)
 
+**Live Demo:** [codelens-ai-ecru.vercel.app](https://codelens-ai-ecru.vercel.app)
+
 ---
 
 ## Features
@@ -43,7 +45,7 @@ Paste any public GitHub repository URL to map its architecture on an interactive
 ### 1. Clone & install dependencies
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/ChiragSingh30/codelens-ai.git
 cd codelens-ai
 npm install
 ```
